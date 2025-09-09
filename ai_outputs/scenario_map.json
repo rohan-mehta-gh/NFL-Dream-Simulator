@@ -1,0 +1,46 @@
+{
+  "week1": { "win": "ai_outputs/summaries/week01_win.txt", "loss": "ai_outputs/summaries/week01_loss.txt" },
+  "week2": { "win": "ai_outputs/summaries/week02_win.txt", "loss": "ai_outputs/summaries/week02_loss.txt" },
+  "week3": { "win": "ai_outputs/summaries/week03_win.txt", "loss": "ai_outputs/summaries/week03_loss.txt" },
+  "week4": { "win": "ai_outputs/summaries/week04_win.txt", "loss": "ai_outputs/summaries/week04_loss.txt" },
+  "week5": { "win": "ai_outputs/summaries/week05_win.txt", "loss": "ai_outputs/summaries/week05_loss.txt" },
+  "week6": { "win": "ai_outputs/summaries/week06_win.txt", "loss": "ai_outputs/summaries/week06_loss.txt" },
+  "week7": { "win": "ai_outputs/summaries/week07_win.txt", "loss": "ai_outputs/summaries/week07_loss.txt" },
+  "week8": { "win": "ai_outputs/summaries/week08_win.txt", "loss": "ai_outputs/summaries/week08_loss.txt" },
+  "week9": { "win": "ai_outputs/summaries/week09_win.txt", "loss": "ai_outputs/summaries/week09_loss.txt" },
+  "week10": { "win": "ai_outputs/summaries/week10_win.txt", "loss": "ai_outputs/summaries/week10_loss.txt" },
+  "week11": { "win": "ai_outputs/summaries/week11_win.txt", "loss": "ai_outputs/summaries/week11_loss.txt" },
+  "week12": { "win": "ai_outputs/summaries/week12_win.txt", "loss": "ai_outputs/summaries/week12_loss.txt" },
+  "week13": { "win": "ai_outputs/summaries/week13_win.txt", "loss": "ai_outputs/summaries/week13_loss.txt" },
+  "week14": { "win": "ai_outputs/summaries/week14_win.txt", "loss": "ai_outputs/summaries/week14_loss.txt" },
+  "week15": { "win": "ai_outputs/summaries/week15_win.txt", "loss": "ai_outputs/summaries/week15_loss.txt" },
+  "week16": { "win": "ai_outputs/summaries/week16_win.txt", "loss": "ai_outputs/summaries/week16_loss.txt" },
+  "week17": { "win": "ai_outputs/summaries/week17_win.txt", "loss": "ai_outputs/summaries/week17_loss.txt" },
+
+  "playoffs": {
+    "wildcard": { "win": "ai_outputs/summaries/wc_win.txt", "loss": "ai_outputs/summaries/wc_loss.txt" },
+    "divisional": { "win": "ai_outputs/summaries/div_win.txt", "loss": "ai_outputs/summaries/div_loss.txt" },
+    "conference": { "win": "ai_outputs/summaries/conf_win.txt", "loss": "ai_outputs/summaries/conf_loss.txt" },
+    "superbowl": { "win": "ai_outputs/summaries/sb_win.txt", "loss": "ai_outputs/summaries/sb_loss.txt" }
+  },
+
+  "season_outcome": {
+    "missed_playoffs": "ai_outputs/videos/season_miss.mp4",
+    "lost_in_playoffs": "ai_outputs/videos/season_loss.mp4",
+    "won_superbowl": "ai_outputs/videos/season_win.mp4"
+  },
+
+  "playoff_audio": {
+    "wildcard": { "win": "ai_outputs/audio/wildcard_win.mp3", "loss": "ai_outputs/audio/wildcard_loss.mp3" },
+    "divisional": { "win": "ai_outputs/audio/divisional_win.mp3", "loss": "ai_outputs/audio/divisional_loss.mp3" },
+    "conference": { "win": "ai_outputs/audio/conference_win.mp3", "loss": "ai_outputs/audio/conference_loss.mp3" },
+    "superbowl": { "win": "ai_outputs/audio/superbowl_win.mp3", "loss": "ai_outputs/audio/superbowl_loss.mp3" }
+  },
+
+  "playoff_images": {
+    "wildcard": { "win": "ai_outputs/images/wildcard_win.png", "loss": "ai_outputs/images/wildcard_loss.png" },
+    "divisional": { "win": "ai_outputs/images/divisional_win.png", "loss": "ai_outputs/images/divisional_loss.png" },
+    "conference": { "win": "ai_outputs/images/conference_win.png", "loss": "ai_outputs/images/conference_loss.png" },
+    "superbowl": { "win": "ai_outputs/images/superbowl_win.png", "loss": "ai_outputs/images/superbowl_loss.png" }
+  }
+}
